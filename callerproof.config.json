@@ -1,0 +1,7 @@
+{
+  "consumers": [
+    { "name": "checkout", "source": { "path": "consumers/checkout" } },
+    { "name": "reports", "source": { "path": "consumers/reports" } },
+    { "name": "badge", "source": { "path": "consumers/badge" } }
+  ]
+}

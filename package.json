@@ -1,0 +1,6 @@
+{
+  "name": "demo-price-label",
+  "version": "1.0.0",
+  "license": "MIT",
+  "files": ["index.js"]
+}

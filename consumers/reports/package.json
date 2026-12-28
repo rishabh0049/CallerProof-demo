@@ -1,0 +1,7 @@
+{
+  "name": "reports",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "test": "node --test" },
+  "dependencies": { "demo-price-label": "file:./demo-price-label-1.0.0.tgz" }
+}
